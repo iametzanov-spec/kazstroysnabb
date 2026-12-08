@@ -1,0 +1,629 @@
+{
+ "_comment": "Чтобы добавить товар: добавьте объект в items нужной категории. Поля image (путь к фото), desc (описание) можно заполнить позже. Если у категории incomplete=true, список из исходного файла был оборван и требует уточнения.",
+ "categories": [
+  {
+   "id": "inert",
+   "name": {
+    "ru": "Инертные материалы",
+    "kk": "Инертті материалдар"
+   },
+   "image": "assets/catalog/cat-inert.jpg",
+   "incomplete": false,
+   "items": [
+    {
+     "id": "inert-01",
+     "name": {
+      "ru": "Песок строительный",
+      "kk": "Құрылыс құмы"
+     },
+     "image": "assets/catalog/inert-01.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "construction sand pile"
+    },
+    {
+     "id": "inert-02",
+     "name": {
+      "ru": "Песок карьерный",
+      "kk": "Карьер құмы"
+     },
+     "image": "assets/catalog/inert-02.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "quarry sand"
+    },
+    {
+     "id": "inert-03",
+     "name": {
+      "ru": "Песок речной",
+      "kk": "Өзен құмы"
+     },
+     "image": "assets/catalog/inert-03.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "river sand"
+    },
+    {
+     "id": "inert-04",
+     "name": {
+      "ru": "Песок мытый",
+      "kk": "Жуылған құм"
+     },
+     "image": "assets/catalog/inert-04.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "washed sand"
+    },
+    {
+     "id": "inert-05",
+     "name": {
+      "ru": "Песок сеяный",
+      "kk": "Електен өткізілген құм"
+     },
+     "image": "assets/catalog/inert-05.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "sieved sand"
+    },
+    {
+     "id": "inert-06",
+     "name": {
+      "ru": "Щебень",
+      "kk": "Қиыршық тас"
+     },
+     "image": "assets/catalog/inert-06.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "crushed stone gravel pile"
+    },
+    {
+     "id": "inert-07",
+     "name": {
+      "ru": "Гравий",
+      "kk": "Малтатас"
+     },
+     "image": "assets/catalog/inert-07.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "gravel"
+    },
+    {
+     "id": "inert-08",
+     "name": {
+      "ru": "Галька",
+      "kk": "Домалақ тас"
+     },
+     "image": "assets/catalog/inert-08.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "river pebbles"
+    },
+    {
+     "id": "inert-09",
+     "name": {
+      "ru": "ПГС",
+      "kk": "ҚМҚ (құм-малтатас қоспасы)"
+     },
+     "image": "assets/catalog/inert-09.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "sand and gravel mix"
+    },
+    {
+     "id": "inert-10",
+     "name": {
+      "ru": "ЩПС",
+      "kk": "ҚҚҚ (қиыршық тас-құм қоспасы)"
+     },
+     "image": "assets/catalog/inert-10.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "crushed stone sand mixture road base"
+    },
+    {
+     "id": "inert-11",
+     "name": {
+      "ru": "Отсев дробления",
+      "kk": "Ұсақтау елінділігі"
+     },
+     "image": "assets/catalog/inert-11.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "stone dust screenings"
+    },
+    {
+     "id": "inert-12",
+     "name": {
+      "ru": "Каменная крошка",
+      "kk": "Тас үгіндісі"
+     },
+     "image": "assets/catalog/inert-12.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "stone chips"
+    },
+    {
+     "id": "inert-13",
+     "name": {
+      "ru": "Керамзит",
+      "kk": "Керамзит"
+     },
+     "image": "assets/catalog/inert-13.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "expanded clay aggregate"
+    },
+    {
+     "id": "inert-14",
+     "name": {
+      "ru": "Скальный грунт",
+      "kk": "Жартасты грунт"
+     },
+     "image": "assets/catalog/inert-14.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "rock fill quarry"
+    },
+    {
+     "id": "inert-15",
+     "name": {
+      "ru": "Супесь",
+      "kk": "Құмдауыт"
+     },
+     "image": "assets/catalog/inert-15.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "sandy loam soil"
+    },
+    {
+     "id": "inert-16",
+     "name": {
+      "ru": "Суглинок",
+      "kk": "Саздауыт"
+     },
+     "image": "assets/catalog/inert-16.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "loam soil"
+    },
+    {
+     "id": "inert-17",
+     "name": {
+      "ru": "Глина",
+      "kk": "Саз"
+     },
+     "image": "assets/catalog/inert-17.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "clay soil"
+    },
+    {
+     "id": "inert-18",
+     "name": {
+      "ru": "Чернозём",
+      "kk": "Қара топырақ"
+     },
+     "image": "assets/catalog/inert-18.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "chernozem black soil"
+    },
+    {
+     "id": "inert-19",
+     "name": {
+      "ru": "Плодородный грунт",
+      "kk": "Құнарлы топырақ"
+     },
+     "image": "assets/catalog/inert-19.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "topsoil"
+    },
+    {
+     "id": "inert-20",
+     "name": {
+      "ru": "Геоматериалы для отсыпки",
+      "kk": "Үюге арналған геоматериалдар"
+     },
+     "image": "assets/catalog/inert-20.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "embankment fill earthworks"
+    }
+   ],
+   "q": "aggregates quarry sand gravel"
+  },
+  {
+   "id": "binders",
+   "name": {
+    "ru": "Цемент и вяжущие материалы",
+    "kk": "Цемент және тұтқыр материалдар"
+   },
+   "image": "assets/catalog/cat-binders.jpg",
+   "incomplete": false,
+   "items": [
+    {
+     "id": "binders-01",
+     "name": {
+      "ru": "Цемент портландцемент",
+      "kk": "Портландцемент"
+     },
+     "image": "assets/catalog/binders-01.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "portland cement bags"
+    },
+    {
+     "id": "binders-02",
+     "name": {
+      "ru": "Цемент сульфатостойкий",
+      "kk": "Сульфатқа төзімді цемент"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "cement sack"
+    },
+    {
+     "id": "binders-03",
+     "name": {
+      "ru": "Цемент быстротвердеющий",
+      "kk": "Тез қататын цемент"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "cement powder"
+    },
+    {
+     "id": "binders-04",
+     "name": {
+      "ru": "Белый цемент",
+      "kk": "Ақ цемент"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "white cement"
+    },
+    {
+     "id": "binders-05",
+     "name": {
+      "ru": "Глинозёмистый цемент",
+      "kk": "Глинозёмді цемент"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "calcium aluminate cement"
+    },
+    {
+     "id": "binders-06",
+     "name": {
+      "ru": "Известь строительная",
+      "kk": "Құрылыс әгі"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "quicklime"
+    },
+    {
+     "id": "binders-07",
+     "name": {
+      "ru": "Гипс строительный",
+      "kk": "Құрылыс гипсі"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "gypsum plaster powder"
+    },
+    {
+     "id": "binders-08",
+     "name": {
+      "ru": "Ангидрит",
+      "kk": "Ангидрит"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "anhydrite mineral"
+    },
+    {
+     "id": "binders-09",
+     "name": {
+      "ru": "Жидкое стекло",
+      "kk": "Сұйық шыны"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "sodium silicate"
+    },
+    {
+     "id": "binders-10",
+     "name": {
+      "ru": "Магнезиальные вяжущие",
+      "kk": "Магнезиалды тұтқыр заттар"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "magnesium oxide powder"
+    },
+    {
+     "id": "binders-11",
+     "name": {
+      "ru": "Минеральные добавки",
+      "kk": "Минералды қоспалар"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "pozzolan"
+    },
+    {
+     "id": "binders-12",
+     "name": {
+      "ru": "Микрокремнезём",
+      "kk": "Микрокремнезём"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "silica fume"
+    },
+    {
+     "id": "binders-13",
+     "name": {
+      "ru": "Зола-унос",
+      "kk": "Ұшпа күл"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "fly ash"
+    },
+    {
+     "id": "binders-14",
+     "name": {
+      "ru": "Шлаковые добавки",
+      "kk": "Қож қоспалары"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "ground granulated blast furnace slag"
+    }
+   ],
+   "q": "cement factory"
+  },
+  {
+   "id": "concrete",
+   "name": {
+    "ru": "Бетон и растворы",
+    "kk": "Бетон және ерітінділер"
+   },
+   "image": "",
+   "incomplete": true,
+   "items": [
+    {
+     "id": "concrete-01",
+     "name": {
+      "ru": "Товарный бетон",
+      "kk": "Тауарлық бетон"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "ready mix concrete truck"
+    },
+    {
+     "id": "concrete-02",
+     "name": {
+      "ru": "Тяжёлый бетон",
+      "kk": "Ауыр бетон"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "concrete pouring"
+    },
+    {
+     "id": "concrete-03",
+     "name": {
+      "ru": "Лёгкий бетон",
+      "kk": "Жеңіл бетон"
+     },
+     "image": "assets/catalog/concrete-03.jpg",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "lightweight concrete block"
+    },
+    {
+     "id": "concrete-04",
+     "name": {
+      "ru": "Мелкозернистый бетон",
+      "kk": "Ұсақ түйіршікті бетон"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "fine concrete mortar"
+    },
+    {
+     "id": "concrete-05",
+     "name": {
+      "ru": "Гидротехнический бетон",
+      "kk": "Гидротехникалық бетон"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "dam concrete"
+    },
+    {
+     "id": "concrete-06",
+     "name": {
+      "ru": "Дорожный бетон",
+      "kk": "Жол бетоны"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "concrete road paving"
+    },
+    {
+     "id": "concrete-07",
+     "name": {
+      "ru": "Жаростойкий бетон",
+      "kk": "Ыстыққа төзімді бетон"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "refractory concrete"
+    },
+    {
+     "id": "concrete-08",
+     "name": {
+      "ru": "Фибробетон",
+      "kk": "Фибробетон"
+     },
+     "image": "",
+     "desc": {
+      "ru": "",
+      "kk": ""
+     },
+     "keywords": [],
+     "q": "fiber reinforced concrete"
+    }
+   ],
+   "q": "concrete mixer truck"
+  }
+ ]
+}
